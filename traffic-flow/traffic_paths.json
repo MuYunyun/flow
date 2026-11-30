@@ -6,14 +6,26 @@
     "uniques": 6
   },
   {
+    "path": "/MuYunyun/flow/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 5
+  },
+  {
+    "path": "/MuYunyun/flow/issues/30",
+    "title": "/issues/30",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/MuYunyun/flow/issues/48",
     "title": "/issues/48",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/flow/releases",
-    "title": "/releases",
+    "path": "/MuYunyun/flow/pull/61/commits",
+    "title": "/pull/61/commits",
     "count": 1,
     "uniques": 1
   },
