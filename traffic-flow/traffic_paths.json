@@ -1,15 +1,27 @@
 [
   {
-    "path": "/MuYunyun/flow",
-    "title": "Overview",
-    "count": 6,
-    "uniques": 6
-  },
-  {
     "path": "/MuYunyun/flow/pulls",
     "title": "/pulls",
+    "count": 7,
+    "uniques": 7
+  },
+  {
+    "path": "/MuYunyun/flow",
+    "title": "Overview",
     "count": 5,
     "uniques": 5
+  },
+  {
+    "path": "/MuYunyun/flow/actions",
+    "title": "/actions",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/flow/commit/20eec518d383c000a5f7755bf4e0c5eb5870c0d6",
+    "title": "/commit/20eec518d383c000a5f7755bf4e0c5eb5870c0d6",
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/MuYunyun/flow/issues/30",
@@ -20,6 +32,12 @@
   {
     "path": "/MuYunyun/flow/issues/48",
     "title": "/issues/48",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/flow/issues/63",
+    "title": "/issues/63",
     "count": 1,
     "uniques": 1
   },
