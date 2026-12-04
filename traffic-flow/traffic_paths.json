@@ -8,8 +8,8 @@
   {
     "path": "/MuYunyun/flow",
     "title": "Overview",
-    "count": 5,
-    "uniques": 5
+    "count": 6,
+    "uniques": 6
   },
   {
     "path": "/MuYunyun/flow/actions",
@@ -38,6 +38,12 @@
   {
     "path": "/MuYunyun/flow/issues/63",
     "title": "/issues/63",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/flow/issues/70",
+    "title": "/issues/70",
     "count": 1,
     "uniques": 1
   },

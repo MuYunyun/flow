@@ -1,6 +1,6 @@
 {
-  "count": 1559,
-  "uniques": 791,
+  "count": 1561,
+  "uniques": 793,
   "views": [
     {
       "timestamp": "2020-10-13T00:00:00Z",
@@ -3638,12 +3638,12 @@
       "uniques": 0
     },
     {
-      "timestamp": "2026-11-19T00:00:00Z",
+      "timestamp": "2026-11-20T00:00:00Z",
       "count": 1,
       "uniques": 1
     },
     {
-      "timestamp": "2026-11-20T00:00:00Z",
+      "timestamp": "2026-11-19T00:00:00Z",
       "count": 1,
       "uniques": 1
     },
@@ -3701,6 +3701,11 @@
       "timestamp": "2026-12-01T00:00:00Z",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ]
 }
