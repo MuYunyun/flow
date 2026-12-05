@@ -8,8 +8,8 @@
   {
     "path": "/MuYunyun/flow",
     "title": "Overview",
-    "count": 6,
-    "uniques": 6
+    "count": 5,
+    "uniques": 5
   },
   {
     "path": "/MuYunyun/flow/actions",
@@ -48,14 +48,14 @@
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/flow/pull/61/commits",
-    "title": "/pull/61/commits",
+    "path": "/MuYunyun/flow/pull/58",
+    "title": "/pull/58",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/muyunyun/flow/actions/metrics/usage",
-    "title": "/actions/metrics/usage",
+    "path": "/MuYunyun/flow/pull/61/commits",
+    "title": "/pull/61/commits",
     "count": 1,
     "uniques": 1
   }
