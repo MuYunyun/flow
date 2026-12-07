@@ -2,14 +2,14 @@
   {
     "path": "/MuYunyun/flow/pulls",
     "title": "/pulls",
-    "count": 7,
-    "uniques": 7
+    "count": 9,
+    "uniques": 9
   },
   {
     "path": "/MuYunyun/flow",
     "title": "Overview",
-    "count": 5,
-    "uniques": 5
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/MuYunyun/flow/actions",
@@ -20,6 +20,12 @@
   {
     "path": "/MuYunyun/flow/commit/20eec518d383c000a5f7755bf4e0c5eb5870c0d6",
     "title": "/commit/20eec518d383c000a5f7755bf4e0c5eb5870c0d6",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/flow/forks",
+    "title": "/forks",
     "count": 1,
     "uniques": 1
   },
@@ -50,12 +56,6 @@
   {
     "path": "/MuYunyun/flow/pull/58",
     "title": "/pull/58",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/flow/pull/61/commits",
-    "title": "/pull/61/commits",
     "count": 1,
     "uniques": 1
   }
