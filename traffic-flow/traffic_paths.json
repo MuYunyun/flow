@@ -14,8 +14,14 @@
   {
     "path": "/MuYunyun/flow/actions",
     "title": "/actions",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/MuYunyun/flow/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/MuYunyun/flow/commit/20eec518d383c000a5f7755bf4e0c5eb5870c0d6",
@@ -50,12 +56,6 @@
   {
     "path": "/MuYunyun/flow/issues/70",
     "title": "/issues/70",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/flow/pull/58",
-    "title": "/pull/58",
     "count": 1,
     "uniques": 1
   }
