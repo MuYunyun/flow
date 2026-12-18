@@ -2,8 +2,8 @@
   {
     "path": "/MuYunyun/flow",
     "title": "Overview",
-    "count": 6,
-    "uniques": 6
+    "count": 7,
+    "uniques": 7
   },
   {
     "path": "/MuYunyun/flow/actions",
@@ -42,12 +42,6 @@
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/flow/issues/70",
-    "title": "/issues/70",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/MuYunyun/flow/issues/9",
     "title": "/issues/9",
     "count": 1,
@@ -56,6 +50,12 @@
   {
     "path": "/MuYunyun/flow/pull/58",
     "title": "/pull/58",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/flow/releases",
+    "title": "/releases",
     "count": 1,
     "uniques": 1
   }
