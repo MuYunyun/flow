@@ -12,12 +12,6 @@
     "uniques": 3
   },
   {
-    "path": "/MuYunyun/flow/pulls",
-    "title": "/pulls",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/MuYunyun/flow/blob/master/README.md",
     "title": "/blob/master/README.md",
     "count": 2,
@@ -26,12 +20,6 @@
   {
     "path": "/MuYunyun/flow/blob/master/Flow Codec.alfredworkflow",
     "title": "/blob/master/Flow Codec.alfredworkflow",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/flow/forks",
-    "title": "/forks",
     "count": 1,
     "uniques": 1
   },
@@ -48,8 +36,8 @@
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/flow/releases",
-    "title": "/releases",
+    "path": "/MuYunyun/flow/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }
